@@ -1,0 +1,93 @@
+MPPT buck power stage, Phase 4 simulation (sheets B, C, D)
+* Phase 4 device models (simulation only, fitted to datasheet numbers quoted in Phase 2)
+* CSD18534KCS: Rds(on) set to the 14.3 mOhm hot value used in Phase 2
+.model QHOT VDMOS(Vto=2.0 Kp=90 Rs=1.5m Rd=11.2m Rg=1.5 Cgs=1.15n Cgdmax=0.75n Cgdmin=4p A=0.5 Cjo=0.98n Vj=0.7 M=0.5 Is=2p N=1.05 Rb=6m TT=15n BV=60 IBV=250u Rds=60Meg)
+.model QTYP VDMOS(Vto=2.0 Kp=90 Rs=1.5m Rd=4.4m Rg=1.5 Cgs=1.15n Cgdmax=0.75n Cgdmin=4p A=0.5 Cjo=0.98n Vj=0.7 M=0.5 Is=2p N=1.05 Rb=6m TT=15n BV=60 IBV=250u Rds=60Meg)
+.model DUF D(Is=5n N=1.9 Rs=60m Cjo=17p TT=70n BV=100)
+.model DZ15 D(Is=1p N=1.1 BV=15 IBV=17m Rs=5)
+.model DT16 D(Is=1p N=1.1 BV=18.7 IBV=1m Rs=0.3 Cjo=1n)
+.model DT28 D(Is=1p N=1.1 BV=32.7 IBV=1m Rs=0.95 Cjo=0.7n)
+.model SHI SW(Vt=0.5 Vh=0.05 Ron=92 Roff=100Meg)
+.model SLO SW(Vt=0.5 Vh=0.05 Ron=44 Roff=100Meg)
+.model SHIT SW(Vt=0.5 Vh=0.05 Ron=57 Roff=100Meg)
+.model SLOT SW(Vt=0.5 Vh=0.05 Ron=33 Roff=100Meg)
+
+* --- panel side stand-in: source with 4.0 ohm slope ---
+Vs src 0 DC 29.072
+Vsi src src1 0
+Rs src1 vin 4.0
+* C1, C2, C3
+C1 vin c1x 220u IC=21.2
+R1e c1x c1y 33m
+C2 vin c2x 220u IC=21.2
+R2e c2x c1y 33m
+Vic c1y 0 0
+C3 vin c3x 1u IC=21.2
+R3e c3x 0 5m
+* hot loop
+Lhot vin d1a 10n
+Rhd vin d1a 20
+Vd1 d1a d1 0
+M1 d1 g1 sw QHOT
+Vd2 sw d2 0
+M2 d2 g2 0 QHOT
+R3 ho g1 10
+R4 g1 sw 10k
+R5 lo g2 10
+R6 g2 0 10k
+C23 g2 0 1.0n
+* --- IR2104 behavioural: ton 680n, toff 150n, dead time 520n ---
+Vhoc hoc 0 PULSE(0 1 0.68u 20n 20n 2.05258e-05 3.1875e-05)
+Vloc loc 0 PULSE(0 1 2.17558e-05 20n 20n 1.02492e-05 3.1875e-05)
+Ben en 0 V=1
+Bhc hc 0 V=V(hoc)*V(en)
+Blc lc 0 V=V(loc)*V(en)
+Bhn hn 0 V=1-V(hc)
+Bln ln 0 V=1-V(lc)
+S1 vb ho hc 0 SHIT
+S2 ho sw hn 0 SLOT
+S3 vcc lo lc 0 SHIT
+S4 lo 0 ln 0 SLOT
+Iqbs vb sw 55u
+* supply and bootstrap
+V12 v12 0 12
+R12 v12 vcc 1
+C7 vcc 0 10u IC=12
+R7 vcc bx 2.2
+D8 bx vb DUF
+C6 vb sw 1u IC=11.74
+* --- L1: flux model, L falls linearly 220 uH -> 116.6 uH at 5.1 A, floor 99 uH ---
+R27 sw snx 10
+C24 snx 0 1n IC=0
+Vl sw l1 0
+Bphi 0 phi I=(V(l1)-V(l2))/1.0
+Cphi phi 0 1u IC=489.943
+Rphi phi 0 1e12
+Bl l1 l2 I=abs(V(phi))<951.4 ? sgn(V(phi))*(220-sqrt(max(48400-40.6*abs(V(phi)),0)))/20.3 : sgn(V(phi))*(5.96+(abs(V(phi))-951.4)/99)
+Rl l2 vout 63m
+* C4, C5
+C4 vout c4x 220u IC=13.565
+R4e c4x c4y 33m
+Vco c4y 0 0
+C5 vout c5x 1u IC=13.565
+R5e c5x 0 5m
+* --- sheet D: battery path ---
+Vbo vout vout_b 0
+Vbo2 vout_b vout_b2 0
+R8 vout g3 100k
+C8g g3 batn 1.4n IC=13.565
+D9 batn g3 DZ15
+M3 jn g3 batn QHOT
+R2 batn 0 10m
+Vj vout_b2 jp 0
+Rfw jp emf 25m
+Vemf emf rb DC 13.365
+Rb rb jn 20m
+
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear maxord=2 itl4=60 
+.tran 1n 0.000255 0.000221531 1n uic
+.control
+run
+plot v(sw) v(g2)
+.endc
+.end

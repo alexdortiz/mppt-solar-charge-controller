@@ -1,0 +1,336 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2ab55f33-9745-4ecf-bda0-1366e8b49894")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 20.32 71.12)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "51182b1e-ede2-4a98-bc18-0fc55b19fe07")
+		(property "Sheetname" "Sheet C: gate driver U1"
+			(at 20.32 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "C_gatedriver.kicad_sch"
+			(at 20.32 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 30.48)
+		(size 45.72 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7b98cec8-c5e5-446b-82a5-f9b130126b56")
+		(property "Sheetname" "A – Panel input & protection"
+			(at 20.32 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "A_input.kicad_sch"
+			(at 20.32 53.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 71.12)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "875c19a4-6f0d-4ffa-bfc0-ec4713a3ba13")
+		(property "Sheetname" "Sheet D: battery output"
+			(at 73.66 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "D_batteryoutput.kicad_sch"
+			(at 73.66 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 104.14)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "98dbe970-5a9c-4d17-bb31-0496696e6b46")
+		(property "Sheetname" "Sheet E2: fast faults"
+			(at 73.66 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "E2_fastfaults.kicad_sch"
+			(at 73.66 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 131.445)
+		(size 45.72 20.955)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b87928bc-4db5-40f5-9b47-328f64502d93")
+		(property "Sheetname" "Sheet F: supplies, Arduino pin map, UI"
+			(at 20.32 130.7334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "F_supplies.kicad_sch"
+			(at 20.32 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 30.48)
+		(size 45.72 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e9f3a9be-6943-4d51-b4c7-f078430b92b4")
+		(property "Sheetname" "B – Buck power stage"
+			(at 73.66 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "B_buck.kicad_sch"
+			(at 73.66 53.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 104.14)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fbd46e0a-00cf-445b-8a8b-de41befd0000")
+		(property "Sheetname" "Sheet E1: sensing"
+			(at 20.32 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "E1_sensing.kicad_sch"
+			(at 20.32 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MPPT"
+				(path "/2ab55f33-9745-4ecf-bda0-1366e8b49894"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

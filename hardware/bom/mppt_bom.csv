@@ -1,0 +1,48 @@
+Vendor,Ref,Need,Buy,Part number,Description,KiCad footprint,Unit USD,Line USD,Price basis
+DigiKey,U1,1,2,IR2104PBF,"Half-bridge gate driver, PDIP-8",DIP-8_W7.62mm,4.13,8.26,seen on a store page
+DigiKey,U2 U3,2,3,INA226AIDGSR,"Current/voltage monitor, VSSOP-10",TSSOP-10_3x3mm_P0.5mm,3.19,9.57,seen on a store page
+DigiKey,U4,1,2,LM78L12ACZ/NOPB,"12 V 100 mA regulator, TO-92",TO-92_Inline,0.6,1.2,seen on a store page
+DigiKey,U5,1,1,TSR 1-2450,"5 V 1 A switching regulator, SIP-3",Converter_DCDC_TRACO_TSR-1_THT,6.28,6.28,seen on a store page
+DigiKey,U7,1,2,LM4040C25ILPR,"2.5 V 0.5 % reference, TO-92",TO-92_Inline,1.41,2.82,seen on a store page
+DigiKey,Q1 Q2 Q3,3,4,CSD18534KCS,"60 V NMOS, TO-220",TO-220-3_Vertical,2.14,8.56,seen on a store page
+DigiKey,D1,1,1,STPS20L60CT,"60 V dual Schottky, TO-220AB",TO-220-3_Vertical,1.82,1.82,seen on a store page
+DigiKey,D1 heatsink,1,1,507302B00000G,"TO-220 bolt-on heatsink, 24 C/W","none (off the pad, leave 20 mm)",0.34,0.34,seen on a store page
+DigiKey,D2,1,2,SMBJ28A,"28 V unidirectional TVS, SMB (Littelfuse)",D_SMB,0.5,1.0,seen on a store page
+DigiKey,D3,1,2,SMBJ16A-TR,"16 V unidirectional TVS, SMB (ST)",D_SMB,0.66,1.32,seen on a store page
+DigiKey,D4 D8,2,3,UF4002-E3/54,"100 V 1 A ultrafast, DO-41",D_DO-41_SOD81_P10.16mm_Horizontal,0.59,1.77,seen on a store page
+DigiKey,D5 D6 D7,3,4,1N5819-E3/73,"40 V 1 A Schottky, DO-41",D_DO-41_SOD81_P10.16mm_Horizontal,0.78,3.12,seen on a store page
+DigiKey,C3,1,2,FA26X7R2A105KNU00,"1 uF 100 V X7R, 5 mm leads",C_Disc_D6.0mm_W4.4mm_P5.00mm,0.91,1.82,seen on a store page
+DigiKey,C5 C6,2,3,FG24X7R1H105KRT06,"1 uF 50 V X7R, 5 mm leads",C_Disc_D5.1mm_W3.2mm_P5.00mm,0.54,1.62,seen on a store page
+DigiKey,C11,1,2,ECA-1HM100,"10 uF 50 V electrolytic, 5x12 mm",CP_Radial_D5.0mm_P2.00mm,0.24,0.48,seen on a store page
+DigiKey,C8 C10 C13-C18 C21 C22,10,12,K104K15X7RF5TL2,"0.1 uF 50 V X7R, 2.5 mm leads",C_Disc_D5.0mm_W2.5mm_P2.50mm,0.17,2.04,seen on a store page
+DigiKey,C19 C20,2,4,K102K15X7RF5TL2,"1 nF 50 V X7R, 2.5 mm leads",C_Disc_D5.0mm_W2.5mm_P2.50mm,0.26,1.04,seen on a store page
+DigiKey,C23 C24,2,4,FG28X7R2A102KNT06,"1 nF 100 V X7R, 5 mm leads",C_Disc_D5.0mm_W2.5mm_P5.00mm,0.3,1.2,seen on a store page
+DigiKey,R3 R5 R9-R12 R27,7,10,MFR-25FBF52-10R,10 ohm 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.042,0.42,assumed from same series
+DigiKey,R4 R6 R18 R20 R21 R22,6,10,MFR-25FBF52-10K,10.0 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.042,0.42,seen on a store page
+DigiKey,R7,1,3,CFR-25JB-52-2R2,2.2 ohm 5 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.3,assumed from same series
+DigiKey,R8,1,3,MFR-25FBF52-100K,100 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.3,assumed from same series
+DigiKey,R13 R19,2,4,MFR-25FBF52-2K2,2.2 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.4,assumed from same series
+DigiKey,R14,1,3,MFR-25FBF52-48K7,48.7 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.3,assumed from same series
+DigiKey,R15 R16,2,4,MFR-25FBF52-1K,1.00 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.4,assumed from same series
+DigiKey,R17,1,3,MFR-25FBF52-53K6,53.6 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.3,assumed from same series
+DigiKey,R23 R24,2,4,MFR-25FBF52-4K7,4.7 k 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.4,assumed from same series
+DigiKey,R25 R26,2,4,MFR-25FBF52-330R,330 ohm 1 % 1/4 W,R_Axial_DIN0207 P10.16,0.1,0.4,assumed from same series
+DigiKey,J1 J2,2,2,1711725,Phoenix MKDS 3/2-5.08 screw terminal,TerminalBlock_Phoenix_MKDS-3-2-5.08,1.81,3.62,seen on a store page
+DigiKey,J5,1,1,PPTC041LFBN-RC,1x4 socket 2.54 mm,PinSocket_1x04_P2.54mm_Vertical,0.42,0.42,seen on a store page
+DigiKey,J6,1,1,PPTC051LFBN-RC,1x5 socket 2.54 mm,PinSocket_1x05_P2.54mm_Vertical,0.5,0.5,assumed
+DigiKey,F1,1,3,0287005.PXCN,ATOF 5 A blade fuse,off-board,0.44,1.32,seen on a store page
+DigiKey,F1 holder,1,1,0FHA0200Z,Inline ATO fuse holder with leads,off-board,9.39,9.39,seen on a store page
+Mouser,L1,1,1,2300LL-221-H-RC,"220 uH 5.1 A toroid, horizontal",L_Toroid_Horizontal_D32.5mm_P28.90mm_Bourns_2300,5.31,5.31,seen on a store page
+Mouser,R1 R2,2,3,WSK2512R0100FEA,10 mohm 1 % 1 W 4-terminal shunt,R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm,1.8,5.4,seen on a store page
+Mouser,C1 C2 C4,3,3,EEU-FR1J221L,"220 uF 63 V, 10x25 mm",CP_Radial_D10.0mm_P5.00mm,1.48,4.44,seen on a store page
+Mouser,U6,1,2,LM393P,"Dual comparator, PDIP-8",DIP-8_W7.62mm,0.68,1.36,seen on a store page
+Mouser,D9,1,2,1N4744A-TAP,"15 V zener, DO-41",D_DO-41_SOD81_P10.16mm_Horizontal,0.43,0.86,seen on a store page
+Mouser,C7,1,2,ECA-1EM100,"10 uF 25 V electrolytic, 5x12 mm",CP_Radial_D5.0mm_P2.00mm,0.3,0.6,seen on a store page
+Mouser,C9,1,2,FG28X7R1H334KRT06,"0.33 uF 50 V X7R, 5 mm leads",C_Disc_D5.0mm_W2.5mm_P5.00mm,0.33,0.66,seen on a store page
+Mouser,C12,1,2,ECE-A1AKS220,"22 uF 10 V electrolytic, 5x5 mm",CP_Radial_D5.0mm_P2.00mm,0.3,0.6,seen on a store page
+Other,NTC1 NTC2,2,2,Adafruit 372,"10 k B3950 epoxy thermistor, 18 in leads",J3 J4: PinHeader_1x02,4.0,8.0,seen on a store page
+Other,A1 headers,1,1,Adafruit 85,Uno R3 stacking headers,Module:Arduino_UNO_R3,1.95,1.95,seen on a store page
+Other,A1,1,1,A000066,Arduino Uno Rev3,Module:Arduino_UNO_R3,27.6,27.6,seen on a store page
+Other,J5 module,1,1,"Addicore 0.96 in OLED, Pinout B",SSD1306 I2C 0x3C,-,6.5,6.5,seen on a store page
+Other,J6 module,1,1,ElectroPeak SEN-23-002,Rotary encoder module,-,0.39,0.39,seen on a store page
+Other,LED1 LED2 J3 J4,1,1,"any 5 mm green + red LED, 2.54 mm pin strip",generic,"LED_D5.0mm, PinHeader_1x02",3.0,3.0,assumed

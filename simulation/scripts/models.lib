@@ -1,0 +1,12 @@
+* Phase 4 device models (simulation only, fitted to datasheet numbers quoted in Phase 2)
+* CSD18534KCS: Rds(on) set to the 14.3 mOhm hot value used in Phase 2
+.model QHOT VDMOS(Vto=2.0 Kp=90 Rs=1.5m Rd=11.2m Rg=1.5 Cgs=1.15n Cgdmax=0.75n Cgdmin=4p A=0.5 Cjo=0.98n Vj=0.7 M=0.5 Is=2p N=1.05 Rb=6m TT=15n BV=60 IBV=250u Rds=60Meg)
+.model QTYP VDMOS(Vto=2.0 Kp=90 Rs=1.5m Rd=4.4m Rg=1.5 Cgs=1.15n Cgdmax=0.75n Cgdmin=4p A=0.5 Cjo=0.98n Vj=0.7 M=0.5 Is=2p N=1.05 Rb=6m TT=15n BV=60 IBV=250u Rds=60Meg)
+.model DUF D(Is=5n N=1.9 Rs=60m Cjo=17p TT=70n BV=100)
+.model DZ15 D(Is=1p N=1.1 BV=15 IBV=17m Rs=5)
+.model DT16 D(Is=1p N=1.1 BV=18.7 IBV=1m Rs=0.3 Cjo=1n)
+.model DT28 D(Is=1p N=1.1 BV=32.7 IBV=1m Rs=0.95 Cjo=0.7n)
+.model SHI SW(Vt=0.5 Vh=0.05 Ron=92 Roff=100Meg)
+.model SLO SW(Vt=0.5 Vh=0.05 Ron=44 Roff=100Meg)
+.model SHIT SW(Vt=0.5 Vh=0.05 Ron=57 Roff=100Meg)
+.model SLOT SW(Vt=0.5 Vh=0.05 Ron=33 Roff=100Meg)
